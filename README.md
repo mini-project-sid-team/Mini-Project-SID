@@ -20,7 +20,7 @@ This repository contains our Mini Project for the Systems and Information Develo
 | Deputy Project Manager & Quality | Rania |
 | Designer | Khadidja |
 | Designer | Leen |
-| Backend Developer | Hafssa |
+| Backend Developer | Hafsa |
 | Backend Developer | Khalil |
 | Frontend Developer | Douaa |
 | DevOps & Security | Sid Ahmed |
