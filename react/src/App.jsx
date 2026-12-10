@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 import Aside from './components/Aside'
 import AIAssistantPage from './pages/AIAssistantPage'
 import RoomsPage from './pages/RoomsPage'
-import BookingPage from './pages/BookingPage'
 import TimetablePage from './pages/TimetablePage'
 import MaintenancePage from './pages/MaintenancePage'
 import UsersRolesPage from './pages/UsersRolesPage'
@@ -15,7 +14,6 @@ const routes = [
   { path: '/ai-assistant', label: 'AI Assistant', Component: AIAssistantPage },
   { path: '/rooms', label: 'Rooms', Component: RoomsPage },
   { path: '/timetable', label: 'Timetable', Component: TimetablePage },
-  { path: '/booking', label: 'Bookings', Component: BookingPage },
   { path: '/maintenance', label: 'Maintenance', Component: MaintenancePage },
   { path: '/users-roles', label: 'Users and roles', Component: UsersRolesPage },
   { path: '/reports', label: 'Reports', Component: ReportsPage },
